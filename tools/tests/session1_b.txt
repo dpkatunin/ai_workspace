@@ -1,0 +1,5 @@
+objects_by_pattern | pattern=СчетФактура
+objects_by_pattern | pattern=Книг
+objects_by_pattern | pattern=Серия
+objects_by_pattern | pattern=Наряд
+objects_by_pattern | pattern=ЭДО

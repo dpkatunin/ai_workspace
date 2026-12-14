@@ -1,0 +1,2 @@
+# p3_pribl.txt
+objects_by_pattern | pattern=Прибыл

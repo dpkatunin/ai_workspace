@@ -1,0 +1,13 @@
+# tasks_batch2.txt — закупки, деньги, склад, производство (сессия 2)
+# Разделитель параметров: запятая. kind= не фильтрует — фильтровать по виду результата на своей стороне. Флаг --full обязателен.
+objects_by_pattern | pattern=*ЗаказПоставщику*
+objects_by_pattern | pattern=*Расход*
+objects_by_pattern | pattern=*КассовыйОрдер*
+objects_by_pattern | pattern=*Авансовый*
+objects_by_pattern | pattern=*ПлатежнаяКарта*
+objects_by_pattern | pattern=*Пересортица*
+objects_by_pattern | pattern=*Договор*
+objects_by_pattern | pattern=*Лизинг*
+objects_by_pattern | pattern=*Амортиза*
+attrs_of | full_name=Документ.ЗаказПокупателя
+#py cli/struct_query.py --full tasks/tasks_batch2.txt

@@ -1,0 +1,11 @@
+objects_by_pattern | pattern=ВидыРабот
+objects_by_pattern | pattern=Расценки
+objects_by_pattern | pattern=Справочник.Операции
+attrs_of | full_name=Документ.СписаниеСоСчета
+objects_by_pattern | pattern=СписаниеСоСчета
+attrs_of | full_name=Документ.ПрочиеРасходы
+attrs_of | full_name=Справочник.НаправленияДеятельности
+objects_by_pattern | pattern=НаправленияДеятельности
+objects_by_pattern | pattern=ВозвратныеОтходы
+objects_by_pattern | pattern=ВидЭлектронногоДокумента
+attrs_of | full_name=Перечисление.ВидыЭлектронныхДокументов

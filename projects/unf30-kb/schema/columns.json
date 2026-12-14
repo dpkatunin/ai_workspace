@@ -1,0 +1,632 @@
+{
+  "struct": {
+    "objects": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "config_id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "kind",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "synonym",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "full_name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "comment",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "register_kind",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "periodicity",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "write_mode",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "conduction",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "hierarchy_type",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "is_hierarchical",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 13,
+        "name": "code_length",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 14,
+        "name": "code_type",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 15,
+        "name": "name_length",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 16,
+        "name": "plan_accounts",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 17,
+        "name": "plan_calculation_types",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 18,
+        "name": "max_subconto",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 19,
+        "name": "properties_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 20,
+        "name": "value_types_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 21,
+        "name": "value_length",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 22,
+        "name": "value_precision",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 23,
+        "name": "value_string_length",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 24,
+        "name": "subsystem",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 25,
+        "name": "subsystem_path",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 26,
+        "name": "source_file",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "objects_fts": [
+      {
+        "cid": 0,
+        "name": "full_name",
+        "type": "",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 1,
+        "name": "name",
+        "type": "",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "synonym",
+        "type": "",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "comment",
+        "type": "",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "attributes": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "object_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "synonym",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "comment",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "role",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "tabular_section",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "check_fill",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "length",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "precision",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "string_length",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "source_file",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "attribute_types": [
+      {
+        "cid": 0,
+        "name": "attribute_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "type_name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "is_reference",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 0
+      }
+    ],
+    "object_links": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "from_object_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "link_type",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "to_full_name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "to_object_id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "source_file",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "movements": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "document_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "register_full_name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "register_kind",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "register_name",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "source_file",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "tabular_sections": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "object_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "synonym",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "predefined": [
+      {
+        "cid": 0,
+        "name": "object_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 2
+      }
+    ],
+    "enum_values": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "object_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "name",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "synonym",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ]
+  },
+  "help": {
+    "help_articles": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "path",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "lang",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "title",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "object_full_name",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "ref_kind",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "form_name",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "text",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "sections_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "anchors_json",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "source_file",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "help_articles_fts": [
+      {
+        "cid": 0,
+        "name": "title",
+        "type": "",
+        "notnull": 0,
+        "pk": 0
+      },
+      {
+        "cid": 1,
+        "name": "text",
+        "type": "",
+        "notnull": 0,
+        "pk": 0
+      }
+    ],
+    "help_links": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "from_path",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "href",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "link_kind",
+        "type": "TEXT",
+        "notnull": 1,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "to_object_full_name",
+        "type": "TEXT",
+        "notnull": 0,
+        "pk": 0
+      }
+    ]
+  }
+}

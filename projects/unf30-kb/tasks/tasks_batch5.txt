@@ -1,0 +1,13 @@
+objects_by_pattern | pattern=*ЗаказПокупателя*
+objects_by_pattern | pattern=*Взносы*
+objects_by_pattern | pattern=*Закрывающий*
+attrs_of | full_name=Документ.СчетНаОплату
+attrs_of | full_name=Перечисление.ВидыОперацийЗаказПоставщику
+attrs_of | full_name=Документ.РасходыПредпринимателя
+attrs_of | full_name=Документ.ПоступлениеВКассу
+objects_by_pattern | pattern=*КассоваяКнига*
+attrs_of | full_name=Документ.ЧекККМ
+objects_by_pattern | pattern=*СтатьяДДС*
+objects_by_pattern | pattern=*ДвиженияДенежныхСредств*
+objects_by_pattern | pattern=*ЗадолженностьПоставщикам*
+attrs_of | full_name=Документ.ЗаказПокупателя

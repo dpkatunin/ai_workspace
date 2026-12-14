@@ -1,0 +1,14 @@
+objects_by_pattern | pattern=*ЗаказПокупателя*
+objects_by_pattern | pattern=*Взносы*
+objects_by_pattern | pattern=*ДоговорыКонтрагентов*
+objects_by_pattern | pattern=*Договор*
+objects_by_pattern | pattern=*ПоступлениеВ*
+objects_by_pattern | pattern=*ПоступлениеНаСчет*
+objects_by_pattern | pattern=*Картой*
+objects_by_pattern | pattern=*Внеоборотн*
+objects_by_pattern | pattern=*СкладскиеАкты*
+attrs_of | full_name=Документ.ЗаказПоставщику
+attrs_of | full_name=Документ.РасходСоСчета
+attrs_of | full_name=Документ.АвансовыйОтчет
+attrs_of | full_name=Документ.СдельныйНаряд
+attrs_of | full_name=Документ.КнигаУчетаДоходовИРасходов

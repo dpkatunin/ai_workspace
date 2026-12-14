@@ -1,0 +1,5 @@
+# Закупки: документ + реквизиты + движения + справка
+objects_by_pattern | pattern=ЗаказПоставщику
+attrs_of | full_name=Документ.ЗаказПоставщику
+movements_of | full_name=Документ.ЗаказПоставщику
+help_search | query=заказ поставщику

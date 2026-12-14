@@ -1,0 +1,1 @@
+objects_by_pattern | pattern=ТипНоменклатуры

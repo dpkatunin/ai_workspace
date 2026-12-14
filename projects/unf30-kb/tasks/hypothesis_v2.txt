@@ -1,0 +1,6 @@
+objects_by_pattern | pattern=Наличн
+objects_by_pattern | pattern=ВводНачальныхОстатков
+objects_by_pattern | pattern=ВыпускПродукции
+attrs_of | full_name=Документ.СдельныйНаряд
+attrs_of | full_name=Документ.ВводОстатковМП
+attrs_of | full_name=РегистрНакопления.ЗарплатаКВыплатеАвансом

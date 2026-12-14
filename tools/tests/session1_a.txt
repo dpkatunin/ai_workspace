@@ -1,0 +1,5 @@
+attrs_of | full_name=Справочник.Номенклатура
+attrs_of | full_name=Справочник.Спецификации
+attrs_of | full_name=Документ.СборкаЗапасов
+attrs_of | full_name=Перечисление.ВариантУчетаСтоимостиОтходов
+attrs_of | full_name=Документ.НачислениеЗарплаты

@@ -1,0 +1,13 @@
+# tasks_batch1.txt — налоги, персонал, опции (сессия 1)
+# Разделитель параметров: запятая. kind= не фильтрует — фильтровать по виду результата на своей стороне. Флаг --full обязателен.
+objects_by_pattern | pattern=*Регламентирован*
+objects_by_pattern | pattern=*НДФЛ*
+objects_by_pattern | pattern=*Взносы*
+objects_by_pattern | pattern=*Декларация*
+objects_by_pattern | pattern=*ЕНС*
+objects_by_pattern | pattern=*ПриемНаРаботу*
+objects_by_pattern | pattern=*Увольнение*
+objects_by_pattern | pattern=*КадровоеПеремещение*
+objects_by_pattern | pattern=*СдельныйНаряд*
+attrs_of | full_name=Документ.НачислениеЗарплаты
+# py cli/struct_query.py --full tasks/tasks_batch1.txt

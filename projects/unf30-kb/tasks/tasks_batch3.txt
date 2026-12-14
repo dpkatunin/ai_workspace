@@ -1,0 +1,46 @@
+# tasks_batch3.txt — диагностика и перезапуск после дефектного прогона
+# Формат: operation, param=value  (разделитель параметров — ЗАПЯТАЯ, KB п.5)
+# ПРАВИЛО: в pattern НЕ передавать звёздочки — поиск по подстроке,
+# звёздочки интерпретируются буквально (диагноз по digest batch1/2: 18/18 нулей при валидных attrs_of).
+# kind= не указывать (KB п.4) — фильтровать на своей стороне.
+#
+# ДЕРЕВО РЕШЕНИЙ:
+# Шаг 1 (контроль): Q1, Q2 — по объектам, гарантированно существующим в L2.
+#   Если ОБА вернули 0 -> раннер/синтаксис сломан, СТОП, пакет не исполнять дальше.
+#   Если оба >0 -> нули batch1/2 объявлены дефектными, идём дальше.
+# Шаг 2 (повторы batch1/2 без звёздочек): Q3..Q18.
+#   Хит = подтверждение объекта. Ноль = по правилу KB п.6-7 честный нуль только
+#   для точечного имени; при подстроке интерпретировать как «не найдено в этой
+#   морфологии», для отсутствия — точечный запрос полного имени.
+#
+# --- Шаг 1. Контроль ---
+objects_by_pattern| pattern=Взносы
+objects_by_pattern| pattern=ЗаказПокупателя
+# Ожидание Q1: >=5 хитов (регистры взносов из L2 блок 5). Ожидание Q2: >=1 хит.
+#
+# --- Шаг 2. Повторы без звёздочек (batch1) ---
+objects_by_pattern| pattern=Регламентирован
+objects_by_pattern| pattern=НДФЛ
+objects_by_pattern| pattern=Декларация
+objects_by_pattern| pattern=ЕНС
+objects_by_pattern| pattern=ПриемНаРаботу
+objects_by_pattern| pattern=Увольнение
+objects_by_pattern| pattern=КадровоеПеремещение
+objects_by_pattern| pattern=СдельныйНаряд
+#
+# --- Шаг 2. Повторы без звёздочек (batch2) ---
+objects_by_pattern| pattern=ЗаказПоставщику
+objects_by_pattern| pattern=Расход
+objects_by_pattern| pattern=КассовыйОрдер
+objects_by_pattern| pattern=Авансовый
+objects_by_pattern| pattern=ПлатежнаяКарта
+objects_by_pattern| pattern=Пересортица
+objects_by_pattern| pattern=Договор
+objects_by_pattern| pattern=Лизинг
+objects_by_pattern| pattern=Амортиза
+#
+# Порядок перезапуска: Q3..Q10 (batch1), затем Q11..Q18 (batch2).
+# Если бюджет сессии ограничен — приоритет: Q1, Q2, затем Договор, ЗаказПоставщику,
+# Расход, НДФЛ, Регламентирован (максимальная плотность решений по Т5, Т9-Т11, Т16).
+
+# py cli/struct_query.py --full tasks/tasks_batch5.txt
